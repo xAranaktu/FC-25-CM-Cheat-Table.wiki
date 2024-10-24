@@ -53,6 +53,8 @@ If you want to tweak these tiers by yourself you can do it by editing `ya_apply_
 
 ![](https://i.imgur.com/1lvNVTa.png)
 
+[![DiamondTierVideo](https://i.imgur.com/BC960sL.png)](https://vimeo.com/1022882691)
+
 ## Potential Range
 
 Generated Player potential will be within defined range.
